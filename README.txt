@@ -51,4 +51,7 @@ This project is fully containerized with Docker, making it easy to run on any sy
         You can find container id in the docker desktop app or you can run in the terminal:
             docker ps
 
+WITHOUT DOCKER YOU MUST HAVE ALL REQUIREMENTS INSTALLED . CLONE THE REPO THEN RUN:
+    streamlit run app.py
+
     
